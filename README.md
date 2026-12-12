@@ -4,8 +4,10 @@
 
 [打开网页版回家的路](https://genshintv-home.github.io/)
 
-主站 · [https://genshintv.com](https://genshintv.com)
+<p>主站 · <a href="https://genshintv.com">https://genshintv.com</a></p>
 
 ## 联系方式
 
-- 商务合作 · [https://t.me/xiaowaner98](https://t.me/xiaowaner98)
+<ul>
+<li>商务合作 · <a href="https://t.me/xiaowaner98">https://t.me/xiaowaner98</a></li>
+</ul>
