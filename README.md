@@ -6,6 +6,12 @@
 
 <p>主站 · <a href="https://genshintv.com">https://genshintv.com</a></p>
 
+## 地址发布页
+
+<ul>
+<li>地址发布页 1 · <a href="https://yuanshen02.com/">https://yuanshen02.com/</a></li>
+</ul>
+
 ## 联系方式
 
 <ul>
